@@ -1,0 +1,6 @@
+[project]
+name = "accessible-ui-regression-workbench"
+version = "0.0.0"
+description = "Offline workbench for keyboard focus and layout observations on synthetic UI fixtures."
+requires-python = ">=3.12"
+dependencies = []

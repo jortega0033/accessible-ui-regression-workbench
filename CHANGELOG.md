@@ -7,3 +7,5 @@ All notable changes to this project are recorded here, in the [Keep a Changelog]
 ### Added
 
 - Delivery tooling: persona agents, review gate hook, Loop Engineering at L1, CI workflow, pull request and issue templates, `next-ticket` driver with a merge rule, UI quality rules and the `ui-ux-pro-max` and `unslop` skills.
+- Design tokens (Pipenzo Flow look) and their rules.
+- Runnable scaffold: `app` package with module stubs, `pyproject.toml`, smoke tests and a `test` CI job.
