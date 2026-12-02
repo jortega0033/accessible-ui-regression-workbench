@@ -18,6 +18,8 @@ The owner made decisions 1 to 10 and 12 for all repositories that get the SDLC k
 | 10 | Open decisions on tickets are settled with the ticket's stated default; where a ticket states none, the conservative option is taken and flagged in the issue. | decided by the owner | 2026-11-22 | The list below; the issues themselves |
 | 11 | Nothing is installed for this project. Python is already on the owner's PC, and the plan uses the already installed Python Playwright package and an existing Chrome or Chromium; no package or browser download is made. | recommended by the orchestrator, following the plan ("an already installed Python Playwright package", "no background install") | 2026-12-02 | `CLAUDE.md` "Commands", `.github/workflows/ci.yml` |
 | 12 | The ten UI rules in `docs/ui-quality.md` are binding, and the `ui-ux-pro-max` and `unslop` skills are installed in the repository and used for UI work and for copy. | decided by the owner | 2026-11-22 | `docs/ui-quality.md`, `.claude/skills/` |
+| 13 | Visual system: the Pipenzo Flow look tokens. | decided by the owner | 2026-11-23 | `web/tokens.css`, `docs/design-tokens.md` |
+| 14 | Token rules 14-D1 to 14-D4. | 14-D1 use of yellow decided by the owner; how it is drawn, and 14-D2 to 14-D4, recommended by the orchestrator and adopted under the owner's delegation of 2026-11-23 | 2026-11-23 | `docs/design-tokens.md`; applied in UI tickets |
 
 ## Open ticket decisions settled by default (entry 10)
 
