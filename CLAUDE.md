@@ -6,7 +6,7 @@ Working instructions for this repository. Read this file first, then the documen
 
 An offline workbench for a frontend maintainer: run original synthetic UI fixtures in a fresh Chrome context, record forward and backward focus paths, a named control check and a clipping measurement, select a baseline, compare a candidate, add manual review notes, and reopen or export the result after a restart. Python 3, SQLite, `127.0.0.1` only, bundled fixtures.
 
-**Nothing is implemented yet.** The repository holds the plan, the delivery tooling and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
+**Only the scaffold exists; there is no product behaviour yet.** The repository holds the plan, the delivery tooling, the runnable scaffold and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
 
 ## Sources of truth
 
@@ -40,8 +40,8 @@ Python 3 with an installed Python Playwright package and Chrome or Chromium for 
 
 | Purpose | Command | Status |
 |---|---|---|
-| Tests | `python -m unittest discover -s tests` | planned: real with the scaffold |
-| Help and version | `python -m app --help` | planned: real with the scaffold |
+| Tests | `python -m unittest discover -s tests` | real (scaffold) |
+| Help and version | `python -m app --help` and `--version` | real (scaffold) |
 | Verify setup | `python -m app setup` | planned: #2 |
 | Open the app | `python -m app serve --port 8770 --data-dir ./data` | planned: #2 and #6 |
 
